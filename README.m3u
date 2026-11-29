@@ -145,6 +145,7 @@ http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/35.m3u8
 http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/22.m3u8
 
 #EXTINF:-1, tvg-logo="https://emiratescricket.com/storage/uploads/news/1671272759.png", INTERNATIONAL T20 LEAGUE LIVE
+http://cdn.pishow.tv/live/1569/master.m3u8
 http://107.167.16.138/zeezesthd/tracks-v1a1/mono.ts.m3u8?token=test
 
 #EXTINF:-1, tvg-logo="https://emiratescricket.com/storage/uploads/news/1671272759.png", INTERNATIONAL T20 LEAGUE LIVE
@@ -1278,7 +1279,7 @@ https://drk6xq0vhn.gpcdn.net/live/somoy_tv_abr/index.m3u8
 http://103.135.253.32:8080/SOMOY-TV/index.m3u8
 
 #EXTINF:-1 tvg-logo="http://upload.wikimedia.org/wikipedia/commons/e/ef/Star_Jalsha_logo_2023.png" group-title="AynaOTT - IN Bangla",Star Jalsha
-#http://103.151.60.162:2122/play/a00w/index.m3u8?hls
+http://cdn.pishow.tv/live/1301/master.m3u8
 
 #EXTINF:-1 group-logo="https://i.postimg.cc/mk41wvy1/Jio-TV.jpg" tvg-id="317" group-title="JioTV | Bengali" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Jalsha_HD.png",Star Jalsha HD
 http://103.17.193.159:5001/live/317.m3u8
@@ -1289,6 +1290,7 @@ https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b19
 https://footfytv.pro/proxy/direct?url=http://livetv.akr4m.com:8080/bdtv/restrem/33.m3u8
 
 #EXTINF:-1 tvg-id="0-9-366" tvg-logo="https://akamaividz2.zee5.com/image/upload/w_auto,h_396,c_scale,f_webp,q_auto:eco/resources/0-9-366/list/1920x1080lista0006de49f9b4d14b3e63b76723b7e8d.png" group-title="Entertainment", Zee Bangla
+http://cdn.pishow.tv/live/1536/master.m3u8
 http://103.148.210.190:8000/play/a0qf/index.m3u8
 
 #EXTINF:-1 tvg-id="9504796" tvg-name="Zee Bangla HD" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/dd74c3cd17ff4baca804bce74b811384/version/0" group-title="Entertainment",Zee Bangla HD
@@ -1318,6 +1320,7 @@ http://103.148.210.190:8000/play/a17t/index.m3u8
 https://livestream7.sunnxt.com/bf76ee92dd01473bb2eb57d137294484/SunBanglaB_IN_index.mpd
 
 #EXTINF:-1 tvg-id="Sony-Aath" group-title="Sony Liv | STREAMX" group-logo="https://i.postimg.cc/WztjDJSc/Sony-Liv-(1).jpg" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/SONY%20AATH.png",Sony Aath
+http://cdn.pishow.tv/live/352/master.m3u8
 https://playlist.nocablenetwork.workers.dev/stream/62.ts
 http://27.124.71.27/Sony_Aath/index.m3u8
 https://techandeat.online/sliv/stream.m3u8?id=1000009255|Referer=https://techandeat.online/
@@ -1332,9 +1335,11 @@ https://live-bangla.akamaized.net/liveabr/pub-iobanglakp3sff/live_720p/chunks.m3
 https://cdn.pishow.tv/ott/live/1473/master.m3u8
 
 #EXTINF:-1 group-logo="https://i.postimg.cc/PrLZryqH/Jio-TV.jpg" tvg-id="1120" tvg-name="Jalsha Movies" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Jalsha_Movies.png" group-title="JioTV+ | Bengali",Jalsha Movies
+http://cdn.pishow.tv/live/1069/master.m3u8
 https://box.bbaria.net:8083/Jalsha_Movie/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 group-logo="https://i.postimg.cc/PrLZryqH/Jio-TV.jpg" tvg-id="457" tvg-name="Jalsha Movies HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Jalsa_Movies_HD.png" group-title="JioTV+ | Bengali",Jalsha Movies HD
+http://cdn.pishow.tv/live/1335/master.m3u8
 http://103.17.193.159:5001/live/457.m3u8
 http://mag.diamondtv.one:80/live/unur/rtdVDBNG2z/25090.m3u8
 http://103.135.253.32:8080/Jalsha_movies-HD/index.m3u8
@@ -1346,6 +1351,7 @@ http://103.17.193.159:5001/live/1657.m3u8
 http://103.114.11.37:8081/Colors-bangla-cinema/index.m3u8?token=sboxcast
 
 #EXTINF:-1 group-logo="https://i.postimg.cc/PrLZryqH/Jio-TV.jpg" tvg-id="3476" tvg-name="Zee Bangla Sonar" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeBanglaSonar.png" group-title="JioTV+ | Unknown",Zee Bangla Sonar
+http://cdn.pishow.tv/live/1537/master.m3u8
 https://playlist.nocablenetwork.workers.dev/stream/66.ts
 https://d1g8wgjurz8via.cloudfront.net/bpk-tv/ColorsHD/default/ColorsHD.m3u8
 
@@ -1361,6 +1367,7 @@ http://38.96.178.205/SONYHD/index.m3u8
 https://ev-fast-mpd.starzplayarabia.com/live/eds/Sony_Ent_TV_New/DASH/Sony_Ent_TV_New.mpd
 
 #EXTINF:-1 tvg-id="SONY-PAL" group-title="Sony Liv | STREAMX" group-logo="https://i.postimg.cc/WztjDJSc/Sony-Liv-(1).jpg" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/SONY%20PAL.png",Sony Pal
+http://cdn.pishow.tv/live/283/master.m3u8
 https://techandeat.online/sliv/stream.m3u8?id=1000009273|Referer=https://techandeat.online/
 http://103.155.18.186:8000/play/a0ac/index.m3u8
 #EXTVLCOPT:http-user-agent=oxoo/1.3.9.d (Linux;Android 16) ExoPlayerLib/2.14.1
@@ -1461,12 +1468,14 @@ http://103.175.73.12:8080/live/29/29_0.m3u8
 https://ev-eu-hw-fast-mpd.starzplayarabia.com/Sony_Max/dash/drm/index.mpd
 
 #EXTINF:-1 tvg-id="SONY-MAX-HD" group-title="Sony Liv | STREAMX" group-logo="https://i.postimg.cc/WztjDJSc/Sony-Liv-(1).jpg" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/Sony_MAX-HD_WHITE.png",Sony Max HD
+http://cdn.pishow.tv/live/334/master.m3u8
 https://playlist.nocablenetwork.workers.dev/stream/50.ts
 https://techandeat.online/sliv/stream.m3u8?id=1000009247|Referer=https://techandeat.online/
 http://mag.diamondtv.one:80/live/unur/rtdVDBNG2z/200457.m3u8
 http://103.155.18.186:8000/play/a01g/index.m3u8
 
 #EXTINF:-1 tvg-id="SONY-MAX2" group-title="Sony Liv | STREAMX" group-logo="https://i.postimg.cc/WztjDJSc/Sony-Liv-(1).jpg" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/Sony_MAX2.png",Sony MAX2
+http://cdn.pishow.tv/live/350/master.m3u8
 http://107.167.16.138/sonymax2/index.m3u8?token=test
 #EXTVLCOPT:http-user-agent=oxoo/1.3.9.d (Linux;Android 16) ExoPlayerLib/2.14.1
 https://sony.dongobd247.workers.dev/stream.m3u8?id=1000044878|referer=https://playyonogames.in/sliv/stream.m3u8?id=100044878
@@ -1480,12 +1489,16 @@ https://sony.dongobd247.workers.dev/stream.m3u8?id=1000009253|referer=https://do
 https://playyonogames.in/sliv/stream.m3u8?id=1000009253|Referer=https://playyonogames.in/
 
 #EXTINF:-1 tvg-id="max_1" tvg-logo="http://monirul.bro.bd/assets/images/MAX 11748857466.png" group-title="Hindi",MAX 1
+http://cdn.pishow.tv/live/1742/master.m3u8
 http://live.balajibroadband.com:3500/live/3418.m3u8
 
-#EXTINF:-1 group-logo="https://i.postimg.cc/mk41wvy1/Jio-TV.jpg" tvg-id="1125" group-title="JioTV | Movies" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Gold.png",Star Gold
+#EXTINF:-1 group-logo="https://i.postimg.cc/mk41wvy1/Jio-TV.jpg" tvg-id="1125" group-title="JioTV | Movies" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Gold.png",Star Gold (MENA)
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=e555f2ebc407542f2dcae962b6ab36ed:38973a7c5576c2fed33e37132f0a2643
 https://ev-eu-hw-fast-mpd.starzplayarabia.com/STAR_Gold_main/dash/drm/index.mpd
+
+#EXTINF:-1 group-logo="https://i.postimg.cc/mk41wvy1/Jio-TV.jpg" tvg-id="1125" group-title="JioTV | Movies" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Gold.png",Star Gold
+http://cdn.pishow.tv/live/1019/master.m3u8
 
 #EXTINF:-1 group-logo="https://i.postimg.cc/PrLZryqH/Jio-TV.jpg" tvg-id="156" tvg-name="Star Gold HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Gold_HD.png" group-title="JioTV+ | Movies",Star Gold HD
 http://103.17.193.159:5001/live/156.m3u8
@@ -1743,6 +1756,7 @@ https://aenetworks-worldwartv-rakuten.amagi.tv/playlist.m3u8
 https://cc-zko1curyce7jh.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-zko1curyce7jh/IQJW/WBD/XXtremeJobs_IN/XXtremeJobs_IN.m3u8
 
 #EXTINF:-1 tvg-id="SONY-BBC-EarthHD.in" group-title="Sony Liv | STREAMX" group-logo="https://i.postimg.cc/WztjDJSc/Sony-Liv-(1).jpg" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/SBBCE_LOGO_NEW_PNG.png",Sony BBC Earth HD
+http://cdn.pishow.tv/live/339/master.m3u8
 https://techandeat.online/sliv/stream.m3u8?id=1000009252|Referer=https://techandeat.online/
 http://103.185.24.134:3001/SONY-BBC/index.m3u8
 
@@ -1877,15 +1891,20 @@ https://cdn.pishow.tv/ott/live/1461/master.m3u8
 #EXTINF:-1 tvg-id="music_india" tvg-logo="http://monirul.bro.bd/assets/images/Music India1750867544.png" group-title="Hindi",Music India
 https://cdn.pishow.tv/ott/live/226/master.m3u8
 
+#EXTINF:-1 tvg-id="ts1183" tvg-name="And Xplor HD" tvg-logo="https://m3u-iptv.github.io/iptv/images/%26Xplor_HD.png" tvg-language="Hindi" group-title="Movies",&Xplor HD
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)
+http://cdn.pishow.tv/live/1580/master.m3u8
+
 #EXTINF:-1 tvg-id="9487112" tvg-name="&Pictures HD" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/75364a7b9f09477b9ee80016a6440b6b/version/0" group-title="Movies",&Pictures HD
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=
-http://116.90.120.149:8000/play/a132/index.m3u8
+http://cdn.pishow.tv/live/1578/master.m3u8
 #http://str24.l9574.com/705.stream/index.m3u8
 
 #EXTINF:-1 tvg-id="9624887" tvg-name="Zee Biskope" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/bb424c74bfd54392a86b4a343996b6d5/version/0" group-title="Entertainment",Zee Biskope
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=
+http://cdn.pishow.tv/live/1540/master.m3u8
 
 #EXTINF:-1 tvg-id="9487104" tvg-name="Zee Bollywood" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/e1de996d54864c78b8daf60d63974223/version/0" group-title="Movies",Zee Bollywood
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
@@ -1893,7 +1912,7 @@ http://116.90.120.149:8000/play/a132/index.m3u8
 http://mag.diamondtv.one:80/live/unur/rtdVDBNG2z/181291.ts
 
 #EXTINF:-1 tvg-id="9487096" tvg-name="Zee Cinema HD" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/c91e031d66e1443a9412978290a260db/version/0" group-title="Movies",Zee Cinema HD
-#http://103.114.11.37:8081/Z-Cinema/index.m3u8?token=sbox
+http://cdn.pishow.tv/live/1577/master.m3u8
 https://ev-eu-hw-fast-mpd.starzplayarabia.com/Zee_Cinema/dash/drm/index.mpd
 
 #EXTINF:-1 tvg-chno="338" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG0022HVX3.png?lock=720x540" group-title="Movies",Zee Cinema HD APAC
@@ -1914,6 +1933,7 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a2
 http://107.167.16.138/zing/index.m3u8?token=test
 
 #EXTINF:-1, ZEE ZEST HD
+http://cdn.pishow.tv/live/1569/master.m3u8
 http://107.167.16.138/zeezesthd/index.m3u8?token=test
 
 #EXTINF:-1 tvg-id="zoom" tvg-logo="http://monirul.bro.bd/assets/images/ZOOM1745040961.png" group-title="Hindi",ZOOM
