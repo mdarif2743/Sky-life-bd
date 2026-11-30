@@ -88,6 +88,9 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ymojggb3li/
 #EXTINF:-1, tvg-logo="https://www.diycraftsguide.com/uploads/tv_image/solh-tv.jpg", SOLHE TV
 https://hrt-stream.movie.af/live/smil:solhetv.smil/playlist.m3u8
 
+#EXTINF:-1 group-title="SKY DIGITAL TV" tvg-logo="https://d1sgwhnao7452x.cloudfront.net/dazn-og.jpg", DAZN TV
+https://jmp2.uk/plu-647f07e74cfc2c0008a2e557.m3u8
+
 #EXTINF:-1, tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/bf/Astro_Sports_UHD_1_%282024%29.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original", ASTRO SPORTS UHD
 
 
