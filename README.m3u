@@ -23,7 +23,7 @@ https://streaming.madanichannel.tv/static/streaming-playlists/hls/d3e49b76-ac06-
 
 #EXTINF:-1 tvg-logo="https://styxsports.b-cdn.net/styxsports-public/web-images/logo(1).png?optimizer=image&width=200" group-title="Cricket", STYX SPORTS 2
 #EXTVLCOPT:http-referrer=https://www.styxsports.com/
-https://amssandbrix.sandbrix.live/sandbrix/streams/mk139q1Mi9bHznBA775016895861.m3u8
+https://cdn-gstyx.styxsports.live/STYX/streams/wsHdsRmTnxaSbYPg6166656081221.m3u8
 
 #EXTINF:-1 tvg-logo="https://styxsports.b-cdn.net/styxsports-public/web-images/logo(1).png?optimizer=image&width=200" group-title="Cricket", STYX SPORTS 3
 #EXTVLCOPT:http-referrer=https://www.styxsports.com/
