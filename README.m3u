@@ -30,14 +30,14 @@ https://cdn-gstyx.styxsports.live/STYX/streams/wsHdsRmTnxaSbYPg6166656081221.m3u
 
 #EXTINF:-1 tvg-logo="https://styxsports.b-cdn.net/styxsports-public/web-images/logo(1).png?optimizer=image&width=200" group-title="Cricket", STYX SPORTS 3
 #EXTVLCOPT:http-referrer=https://www.styxsports.com/
-
+https://cdn-gstyx.styxsports.live/STYX/streams/AFr2BFHTTU11r2Kx6185090311657.m3u8
 
 #EXTINF:-1 tvg-logo="https://styxsports.b-cdn.net/styxsports-public/web-images/logo(1).png?optimizer=image&width=200" group-title="Cricket", STYX SPORTS 4
 #EXTVLCOPT:http-referrer=https://www.styxsports.com/
-
+https://cdn-gstyx.styxsports.live/STYX/streams/nNK1QSIWwPjdGS1a6155237133133.m3u8
 
 #EXTINF:-1 tvg-logo="https://styxsports.b-cdn.net/styxsports-public/web-images/logo(1).png?optimizer=image&width=200" group-title="Cricket", STYX SPORTS 5
-
+https://cdn-gstyx.styxsports.live/STYX/streams/nNK1QSIWwPjdGS1a6155237133133.m3u8
 
 #EXTINF:-1 tvg-id="live_fc_porto_vs_usc_paredes_bein_sports_us" tvg-name="[Live] FC Porto Vs USC Paredes - beIN SPORTS US" tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/336/image/dark" group-title="live_sports" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",[Live] FC Porto Vs USC Paredes - beIN SPORTS US
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
