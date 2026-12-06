@@ -1352,6 +1352,8 @@ http://103.135.253.32:8080/Jalsha_movies-HD/index.m3u8
 http://103.114.11.37:8081/Jalsha-Movies/index.m3u8?token=sboxcast
 
 #EXTINF:-1 group-logo="https://i.postimg.cc/PrLZryqH/Jio-TV.jpg" tvg-id="1657" tvg-name="Colors Bangla Cinema" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Colors_Bangla_Cinema.png" group-title="JioTV+ | Bengali",Colors Bangla Cinema
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)
+http://cdn.pishow.tv/live/373/master.m3u8
 #http://103.17.193.159:5001/live/1657.m3u8
 #https://livetv.shamon-cable.net:8443/Colors-bangla-cinema/index.m3u8
 http://103.114.11.37:8081/Colors-bangla-cinema/index.m3u8?token=sbox
@@ -1568,6 +1570,8 @@ http://163.61.226.31:9981/stream/channelid/1225596390?profile=pass
 
 
 #EXTINF:-1 tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ColorsCineplexHD.png" group-title="HINDI", COLORS CINEPLEX HD
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)
+http://cdn.pishow.tv/live/326/master.m3u8
 #http://103.17.193.159:5001/live/1477.m3u8
 http://live.balajibroadband.com:3500/live/1477.m3u8
 http://103.185.24.134:3001/COLORS-CINEPLEX-HD/tracks-v1a1/mono.m3u8
@@ -1577,6 +1581,8 @@ http://mag.diamondtv.one:80/live/unur/rtdVDBNG2z/200465.m3u8
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/6c2dad79b7261eb3553da450272e25279ea0bfaa/streams/gb/YuppTV/ColorsCineplexUK.m3u8
 
 #EXTINF:-1 tvg-id="colorscineplexbollywood" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ColorsCineplexBollywood.png" group-title="Movies",Colors Cineplex Bollywood
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)
+http://cdn.pishow.tv/live/1634/master.m3u8
 #http://103.17.193.159:5001/live/1763.m3u8
 #http://163.61.226.31:9981/stream/channelid/1709941389?profile=pass
 http://live.balajibroadband.com:3500/live/1763.m3u8
@@ -1584,6 +1590,8 @@ http://103.17.193.159:5001/live/1763.m3u8
 http://202.70.146.135:8000/play/a058/index.m3u8
 
 #EXTINF:-1 tvg-id="colors-cineplex-superhit" tvg-name="Colors Cineplex Superhit" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ColorsCineplexSuperhit.png" group-title="BDIX 1",Colors Cineplex Superhit
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)
+http://cdn.pishow.tv/live/293/master.m3u8
 #http://103.17.193.159:5001/live/1450.m3u8
 #http://163.61.226.31:9981/stream/channelid/2039746374?profile=pass
 http://live.balajibroadband.com:3500/live/1450.m3u8
@@ -1750,6 +1758,8 @@ https://amg01448-samsungin-news18bangla-samsungin-ad-qy.amagi.tv/playlist/amg014
 https://thelegitpro.in/pntv/rplusnews24x7/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://otapp.store/uploads/tv_image/sm/discovery-channel-bengali.png" group-title="SM_IPTV",Discovery Channel
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)
+http://cdn.pishow.tv/live/1101/master.m3u8
 http://103.17.193.159:5001/live/3428.m3u8
 http://live.balajibroadband.com:3500/live/3428.m3u8
 #http://103.135.253.32:8080/DISCOVERY/tracks-v1a1/mono.m3u8
