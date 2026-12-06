@@ -1352,9 +1352,9 @@ http://103.135.253.32:8080/Jalsha_movies-HD/index.m3u8
 http://103.114.11.37:8081/Jalsha-Movies/index.m3u8?token=sboxcast
 
 #EXTINF:-1 group-logo="https://i.postimg.cc/PrLZryqH/Jio-TV.jpg" tvg-id="1657" tvg-name="Colors Bangla Cinema" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Colors_Bangla_Cinema.png" group-title="JioTV+ | Bengali",Colors Bangla Cinema
-http://103.17.193.159:5001/live/1657.m3u8
+#http://103.17.193.159:5001/live/1657.m3u8
 #https://livetv.shamon-cable.net:8443/Colors-bangla-cinema/index.m3u8
-http://103.114.11.37:8081/Colors-bangla-cinema/index.m3u8?token=sboxcast
+http://103.114.11.37:8081/Colors-bangla-cinema/index.m3u8?token=sbox
 
 #EXTINF:-1 group-logo="https://i.postimg.cc/PrLZryqH/Jio-TV.jpg" tvg-id="3476" tvg-name="Zee Bangla Sonar" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeBanglaSonar.png" group-title="JioTV+ | Unknown",Zee Bangla Sonar
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)
@@ -1383,6 +1383,8 @@ https://sony.dongobd247.workers.dev/stream.m3u8?id=1000009273|referer=https://pl
 https://playyonogames.in/sliv/stream.m3u8?id=1000009273|Referer=https://playyonogames.in/
 
 #EXTINF:-1 group-title="Entertainment" tvg-logo="https://assets.dishhomego.com.np/f_webp,q_85,w_250/CbCVfZ4BOObeQ4xxZOla/posters/2c4a5c4a-ae9a-4ff8-b282-d4e45586fd30.png" tvg-id="117" tvg-name="sony-sab-hd" ,Sony SAB HD
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)
+http://cdn.pishow.tv/live/332/master.m3u8
 https://techandeat.online/sliv/stream.m3u8?id=1000009248|Referer=https://techandeat.online/
 http://mag.diamondtv.one:80/live/unur/rtdVDBNG2z/200450.m3u8
 http://103.155.18.186:8000/play/a025/index.m3u8
@@ -1406,7 +1408,7 @@ http://mag.diamondtv.one:80/live/unur/rtdVDBNG2z/200466.m3u8
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsme.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ColorsRishtey.png" group-title="HINDI", COLORS RISHTEY
-http://103.17.193.159:5001/live/279.m3u8
+#http://103.17.193.159:5001/live/279.m3u8
 http://live.balajibroadband.com:3500/live/279.m3u8
 http://163.61.226.31:9981/stream/channelid/297962113?profile=pass
 https://manatv.akamaized.net/090823/smil:ristheyamerica.smil/playlist.m3u8
@@ -1450,6 +1452,8 @@ https://d47ddb99.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3
 https://285abc3a.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfQW5kVFZfSExT/playlist.m3u8
 
 #EXTINF:-1 group-logo="https://i.postimg.cc/PrLZryqH/Jio-TV.jpg" tvg-id="931" tvg-name="Star Bharat HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Bharat_HD.png" group-title="JioTV+ | Entertainment",Star Bharat HD
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)
+http://cdn.pishow.tv/live/1189/master.m3u8
 http://103.17.193.159:5001/live/931.m3u8
 #http://103.135.253.32:8080/STAR-BHARAT/index.m3u8
 http://116.90.120.149:8000/play/a13b/index.m3u8
@@ -1492,7 +1496,7 @@ https://sony.dongobd247.workers.dev/stream.m3u8?id=1000044878|referer=https://pl
 https://playyonogames.in/sliv/stream.m3u8?id=1000044878|Referer=https://playyonogames.in/
 
 #EXTINF:-1 tvg-id="SONY-WAH" group-title="Sony Liv | STREAMX" group-logo="https://i.postimg.cc/WztjDJSc/Sony-Liv-(1).jpg" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/Sony_WAH.png",Sony WAH
-https://techandeat.online/sliv/stream.m3u8?id=1000009253|Referer=https://techandeat.online/
+#https://techandeat.online/sliv/stream.m3u8?id=1000009253|Referer=https://techandeat.online/
 http://live.balajibroadband.com:3500/live/1393.m3u8
 #EXTVLCOPT:http-user-agent=oxoo/1.3.9.d (Linux;Android 16) ExoPlayerLib/2.14.1
 https://sony.dongobd247.workers.dev/stream.m3u8?id=1000009253|referer=https://dongobd247.worker.dev/stream.m3u8?id=1000009253
@@ -1513,8 +1517,9 @@ https://ev-eu-hw-fast-mpd.starzplayarabia.com/STAR_Gold_main/dash/drm/index.mpd
 http://cdn.pishow.tv/live/1019/master.m3u8
 
 #EXTINF:-1 group-logo="https://i.postimg.cc/PrLZryqH/Jio-TV.jpg" tvg-id="156" tvg-name="Star Gold HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Gold_HD.png" group-title="JioTV+ | Movies",Star Gold HD
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)
+http://cdn.pishow.tv/live/1169/master.m3u8
 http://103.17.193.159:5001/live/156.m3u8
-http://116.90.120.149:8000/play/a12a/index.m3u8
 http://103.114.11.37:8081/StarGold/index.m3u8?token=sboxcast
 http://103.135.253.32:8080/STAR-GOLD-HD/index.m3u8
 #http://103.114.11.37:8081/StarGold/index.m3u8?token=dsgdfgsdfgasf
@@ -1525,25 +1530,35 @@ http://66.102.126.10:8000/play/a00f/index.m3u8
 http://mag.diamondtv.one:80/live/unur/rtdVDBNG2z/353225.m3u8
 
 #EXTINF:-1 group-logo="https://i.postimg.cc/PrLZryqH/Jio-TV.jpg" tvg-id="3096" tvg-name="Star Gold 2 HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Gold_2_HD.png" group-title="JioTV+ | Movies",Star Gold 2 HD
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)
+http://cdn.pishow.tv/live/1632/master.m3u8
 http://103.17.193.159:5001/live/3096.m3u8
 http://107.167.16.138/stargold2/index.m3u8?token=test
 http://66.102.126.10:8000/play/a077/index.m3u8
 
 #EXTINF:-1 group-logo="https://i.postimg.cc/PrLZryqH/Jio-TV.jpg" tvg-id="1113" tvg-name="Star Gold Select HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Gold_Select_HD.png" group-title="JioTV+ | Movies",Star Gold Select HD
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)
+http://cdn.pishow.tv/live/1181/master.m3u8
 http://103.17.193.159:5001/live/1113.m3u8
 http://116.90.120.149:8000/play/a131/index.m3u8
 
 #EXTINF:-1 group-logo="https://i.postimg.cc/PrLZryqH/Jio-TV.jpg" tvg-id="3098" tvg-name="Star Gold Thrills" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Gold_Thrills.png" group-title="JioTV+ | Movies",Star Gold Thrills
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)
+http://cdn.pishow.tv/live/1021/master.m3u8
 http://103.17.193.159:5001/live/3098.m3u8
 http://mag.diamondtv.one:80/live/unur/rtdVDBNG2z/181317.m3u8
 http://66.102.126.10:8000/play/a00c/index.m3u8
 
 #EXTINF:-1 group-logo="https://i.postimg.cc/PrLZryqH/Jio-TV.jpg" tvg-id="3097" tvg-name="Star Gold Romance" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Gold_Romance.png" group-title="JioTV+ | Movies",Star Gold Romance
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)
+http://cdn.pishow.tv/live/1009/master.m3u8
 http://103.17.193.159:5001/live/3097.m3u8
 http://116.90.120.149:8000/play/a12c/index.m3u8
 http://mag.diamondtv.one:80/live/unur/rtdVDBNG2z/200511.m3u8
 
 #EXTINF:-1 tvg-id="StarUtsavMovies.in" tvg-name="Star Utsav Movies KB" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_STAR_UTSAV_MOVIES/images/LOGO_HD/image.png" tvg-country="IN" group-title="Movies" tvg-quality="576p",Star Utsav Movies
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)
+http://cdn.pishow.tv/live/1023/master.m3u8
 http://163.61.226.31:9981/stream/channelid/1225596390?profile=pass
 
 #EXTINF:-1 tvg-id="3543" tvg-name="Eros Universe Bollywood Cinema" tvg-logo="http://103.17.193.159:5001/jtvimage/blywcm.png" tvg-language="Hindi" tvg-type="Movies" group-title="Movies", Eros Universe Bollywood Cinema
@@ -1553,7 +1568,7 @@ http://163.61.226.31:9981/stream/channelid/1225596390?profile=pass
 
 
 #EXTINF:-1 tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ColorsCineplexHD.png" group-title="HINDI", COLORS CINEPLEX HD
-http://103.17.193.159:5001/live/1477.m3u8
+#http://103.17.193.159:5001/live/1477.m3u8
 http://live.balajibroadband.com:3500/live/1477.m3u8
 http://103.185.24.134:3001/COLORS-CINEPLEX-HD/tracks-v1a1/mono.m3u8
 http://mag.diamondtv.one:80/live/unur/rtdVDBNG2z/200465.m3u8
@@ -1562,15 +1577,15 @@ http://mag.diamondtv.one:80/live/unur/rtdVDBNG2z/200465.m3u8
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/6c2dad79b7261eb3553da450272e25279ea0bfaa/streams/gb/YuppTV/ColorsCineplexUK.m3u8
 
 #EXTINF:-1 tvg-id="colorscineplexbollywood" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ColorsCineplexBollywood.png" group-title="Movies",Colors Cineplex Bollywood
-http://103.17.193.159:5001/live/1763.m3u8
-http://163.61.226.31:9981/stream/channelid/1709941389?profile=pass
+#http://103.17.193.159:5001/live/1763.m3u8
+#http://163.61.226.31:9981/stream/channelid/1709941389?profile=pass
 http://live.balajibroadband.com:3500/live/1763.m3u8
 http://103.17.193.159:5001/live/1763.m3u8
 http://202.70.146.135:8000/play/a058/index.m3u8
 
 #EXTINF:-1 tvg-id="colors-cineplex-superhit" tvg-name="Colors Cineplex Superhit" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ColorsCineplexSuperhit.png" group-title="BDIX 1",Colors Cineplex Superhit
-http://103.17.193.159:5001/live/1450.m3u8
-http://163.61.226.31:9981/stream/channelid/2039746374?profile=pass
+#http://103.17.193.159:5001/live/1450.m3u8
+#http://163.61.226.31:9981/stream/channelid/2039746374?profile=pass
 http://live.balajibroadband.com:3500/live/1450.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/SweetBoy4141/iptv/main/logo/YYZ TV.jpg",YYZ TV
@@ -1600,12 +1615,16 @@ https://cdnb4u.wiseplayout.com/B4U_Bhojpuri/master.m3u8
 https://cdn.pishow.tv/ott/live/1033/master.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.lyngsat.com/logo/tv/ss/sony-pix-in.png", SONY PIX HD
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)
+http://cdn.pishow.tv/live/341/master.m3u8
 http://103.17.193.159:5001/live/762.m3u8
 https://techandeat.online/sliv/stream.m3u8?id=1000009258|Referer=https://techandeat.online/
 #EXTVLCOPT:http-referer=https://techandeat.online/sliv/
 https://p4kp.rjmbts.workers.dev/22124.m3u8
 
 #EXTINF:-1 group-logo="https://i.postimg.cc/mk41wvy1/Jio-TV.jpg" tvg-id="1104" group-title="JioTV | English" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Movies_HD.png",Star Movies HD
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)
+http://cdn.pishow.tv/live/1209/master.m3u8
 http://103.17.193.159:5001/live/1104.m3u8
 https://p4kp.rjmbts.workers.dev/349.m3u8
 http://103.114.11.37:8081/Star-Movies/index.m3u8?token=sboxcast
@@ -1613,6 +1632,8 @@ http://103.114.11.37:8081/Star-Movies/index.m3u8?token=sboxcast
 http://103.185.24.134:3001/Star-Movies/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 group-logo="https://i.postimg.cc/mk41wvy1/Jio-TV.jpg" tvg-id="1110" group-title="JioTV | English" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Movies_Select_HD.png",Star Movies Select HD
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)
+http://cdn.pishow.tv/live/1173/master.m3u8
 http://103.17.193.159:5001/live/1110.m3u8
 https://p4kp.rjmbts.workers.dev/353.m3u8
 http://103.114.11.37:8081/Star-movies-select/index.m3u8?token=sboxcast
@@ -1931,7 +1952,7 @@ http://cdn.pishow.tv/live/1577/master.m3u8
 https://ev-eu-hw-fast-mpd.starzplayarabia.com/Zee_Cinema/dash/drm/index.mpd
 
 #EXTINF:-1 tvg-chno="338" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG0022HVX3.png?lock=720x540" group-title="Movies",Zee Cinema HD APAC
-https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/sg/YuppTV/ZeeCinemaAPAC.m3u8
+#https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/sg/YuppTV/ZeeCinemaAPAC.m3u8
 
 #EXTINF:-1 tvg-id="9487052" tvg-name="Zee Action" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/34108078d7874122b00072cb48a6968a/version/0" group-title="Movies",Zee Action
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
