@@ -118,7 +118,7 @@ https://jmp2.uk/plu-647f07e74cfc2c0008a2e557.m3u8
 https://jmp2.uk/plu-65ea8b928145cb0008509426.m3u8
 
 #EXTINF:-1, tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/92/SS_4K.jpg/revision/latest?cb=20250620093344", STAR 4K
-https://sflex.fun/SFlex-StarShare/796230.m3u8
+https://bdix.sm-iptv.xyz/@sm_iptv_bd/ssc_sports_5_hd/index.m3u8
 
 #EXTINF:-1 group-title="Sports" tvg-logo="https://iili.io/nk5ZpJR.jpg",ACTION SPORTS 1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -221,8 +221,8 @@ https://river-1.rutube.ru/stream/genetta-411.ntv.rutube.ru/XSyPBLWWpe66PROnv4t-p
 https://sflex.fun/SFlex-StarShare/1856.m3u8
 
 #EXTINF:-1, tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/18833/image/dark", BAN VS SA odi
+https://bdix.sm-iptv.xyz/@sm_iptv_bd/t_sports_hd/index.m3u8
 http://103.209.196.22:84/feed1001/index.m3u8
-https://bdixbd.net/play/bgjm/720/index.m3u8?device=web-9m5gnp5c&token=w.1796433622.u7qY_gtDkxhCNSAB60OYsz&web=1
 
 #EXTINF:-1, tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/18833/image/dark", BAN VS SA odi
 http://bosstv.click:8080/live/18012689/77561563/92703.m3u8
@@ -259,13 +259,13 @@ https://mediapackage-sky-three-source.fullscreen.nz/index.m3u8
 #EXTINF:-1 tvg-id="9624886" tvg-name="Unite8 Sports 1 HD" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/396cbd0f0e8d492db65b304859af478d/version/0" group-title="Sports",Unite8 Sports 1 HD
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=20c49271321446c38ea7233331ea1379:60d77fb1426a24b037498181d5c6e1ad
-#https://d2o8pibksxtln6.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd
+https://bdix.sm-iptv.xyz/@sm_iptv_bd/unite8_sports_1_hd/index.m3u8
 http://103.148.210.190:8000/play/a0zd/index.m3u8
 
 #EXTINF:-1 tvg-id="9624884" tvg-name="Unite8 Sports 2 HD" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/03fc75c46d9a4b8daff3ef58d77c5bc7/version/0" group-title="Sports",Unite8 Sports 2 HD
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=fac2a31969024d2db77b5c9ffd56b4b5:9423ce7d63bfa9ff2045490e99229bb2
-#https://d2o8pibksxtln6.cloudfront.net/live/media/Unite8_Sports_2_HD/dash/Unite8_Sports_2_HD.mpd
+https://bdix.sm-iptv.xyz/@sm_iptv_bd/flix_hd/index.m3u8
 http://103.148.210.190:8000/play/a0zh/index.m3u8
 
 #EXTINF:-1 group-title="Sports World" tvg-logo="https://img1.wsimg.com/isteam/ip/d08bca69-c528-4050-938f-bd511aa0a61f/blob-0004.png/:/cr=t:0%25,l:22.59%25,w:54.82%25,h:54.82%25", Action Sports 2
@@ -1132,7 +1132,7 @@ https://s1.ideationtec.live/Saudi_Sunnah_HD/Saudi_Sunnah_HD.m3u8
 https://tiger-hub.vercel.app@vodzong.mjunoon.tv:8087/streamtest/SaudiSunnah-141/playlist.m3u8
 
 #EXTINF:-1, tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/445e46fa18ca002bff3de50203fdf3af.jpg?width=700", BIG BOSS BANGLA
-https://sflex.fun/SFlex-StarShare/796230.m3u8
+
 
 #EXTINF:-1 tvg-id="btvhd" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/BTV.webp" group-title="Bangla",BTV.HD
 #http://103.238.115.159:8080/111/video.m3u8?token=ZIBOPLAYVS
@@ -1145,13 +1145,13 @@ https://nkafmbewiff.gpcdn.net/tile_2/master.m3u8
 https://tvsen6.aynaott.com/TjGR1cgnhxfhxfgnfgnj/index.m3u8
 
 #EXTINF:-1 tvg-chno="113" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/1/15/BTV_News_Logo.svg/1280px-BTV_News_Logo.svg.png" group-title="BANGLADESH", বিটিভি নিউজ
-#http://103.148.210.190:8000/play/a0c0/index.m3u8
+https://bdix.sm-iptv.xyz/@sm_iptv_bd/btv_hd/index.m3u8
 https://bd-tv.sm-monirul-islam-rs.workers.dev/btv_news/index.m3u8
 http://bosstv.click:8080/live/18012689/77561563/132005.m3u8
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/btvbd-office-sg.stream/index.m3u8
 
 #EXTINF:-1 tvg-chno="114" tvg-logo="https://raw.githubusercontent.com/AsimDipto/Logo-box/refs/heads/main/Bangladesh/sangsad-television-bd.png" group-title="BANGLADESH", সংসদ বাংলাদেশ
-#http://103.148.210.190:8000/play/a0c4/index.m3u8
+https://bdix.sm-iptv.xyz/@sm_iptv_bd/sangsad_tv_hd/index.m3u8
 https://bd-tv.sm-monirul-islam-rs.workers.dev/btv_shangshad/index.m3u8
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/songsodtv-world.stream/tracks-v1a1/mono.m3u8
 
