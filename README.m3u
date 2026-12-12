@@ -213,9 +213,10 @@ https://sonyeventsglobal.akamaized.net/hls/live/2120306/criclive1212/ENG/std_lrh
 https://spchown.bondsplive.site/441113/logosp.webp?&e=.m3u8
 
 #EXTINF:-1, tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/18833/image/dark", BAN VS SA odi
-https://river-1.rutube.ru/stream/genetta-411.ntv.rutube.ru/XSyPBLWWpe66PROnv4t-pg/1795592395/7c13a51576b9ff2601f08f5d57dd5169/720p_stream.m3u8
+https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=ESeK2qWTROnqUU-EqdtYBw&e=2075227853&scheme=https
 
 #EXTINF:-1, tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/18833/image/dark", BAN VS SA odi
+http://103.16.24.4:8083/19.m3u8
 https://sflex.fun/SFlex-StarShare/1856.m3u8
 
 #EXTINF:-1, tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/18833/image/dark", BAN VS SA odi
