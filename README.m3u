@@ -278,6 +278,12 @@ https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-
 #EXTINF:-1 tvg-id="bbc1.uk@SD"tvg-logo="https://picserve.netplus.ch/channels/bbc1.png" tvg-country="EN" tvg-language="english" group-title="generalist",BBC ONE HD
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_one/live.livx/playlist.m3u8
 
+#EXTINF:-1 group-title="TIM CABLE TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkMvF_2jWXeBcd5jgNiwmVVsqEPC48AK0ZQNSpuaVC_w&s", BBC Two Hd
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_two/live.livx/playlist.m3u8
+
+#EXTINF:-1 group-title="TIM CABLE TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRL3cmhVqNWKC-2jCHmarmv8Ua4LDKa_izC4MJauukVBg&s=10", BBC Four hd
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_four/live.livx/playlist.m3u8
+
 #EXTINF:-1 tvg-id="SPORTDIGITAL FREE" tvg-logo="https://i.ibb.co/XX6rKD0/sdf.png" group-title="SPORTS",SPORTDIGITAL FREE
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
