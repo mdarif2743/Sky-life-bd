@@ -213,7 +213,8 @@ https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ulr08eln
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5014:6784567890abcfebcd23aa27e4ac2813
-https://wbd.skandha.tv/EuroSport/EuroSport.isml/.mpd
+#https://wbd.skandha.tv/EuroSport/EuroSport.isml/.mpd
+https://spchown.bondsplive.site/441113/logosp.webp?&e=.m3u8
 
 #EXTINF:-1, tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/18833/image/dark", BAN VS SA odi
 https://river-1.rutube.ru/stream/genetta-411.ntv.rutube.ru/XSyPBLWWpe66PROnv4t-pg/1795592395/7c13a51576b9ff2601f08f5d57dd5169/720p_stream.m3u8
