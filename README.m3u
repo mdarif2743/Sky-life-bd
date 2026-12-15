@@ -1502,7 +1502,7 @@ http://163.61.226.31:9981/stream/channelid/894286890?profile=pass
 https://ev-eu-hw-fast-mpd.starzplayarabia.com/Zee_TV_HD_ME/dash/drm/index.mpd
 
 #EXTINF:-1 tvg-chno="110" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG002FYLVC.png?lock=720x540" group-title="Entertainment",Zee TV HD APAC
-https://d1rc86nwwc9fag.cloudfront.net/260723/zeetvapachd_2500/chunks.m3u8
+https://da86m1sqpm3o0.cloudfront.net/230822/zeetvapachd.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-chno="110" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG002FYLVC.png?lock=720x540" group-title="Entertainment",Zee TV HD
 http://38.96.178.205/ZEE_TV/index.m3u8
