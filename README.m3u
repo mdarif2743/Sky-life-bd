@@ -2130,7 +2130,7 @@ http://live.balajibroadband.com:3500/live/1392.m3u8
 http://103.17.193.159:5001/live/1392.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://www.exchange4media.com/news-photo/112560-pic161.jpg" group-title="KIDS", ETV BAL BHARAT
-
+http://cdn.pishow.tv/live/204/master.m3u8
 
 #EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s143663_ld_h15_aa.png" group-title="watcho",Pogo
 #KODIPROP:inputstream.adaptive.license_type=clearkey
