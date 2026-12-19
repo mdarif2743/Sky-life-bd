@@ -22,10 +22,11 @@ https://tvsen3.aynaott.com/z24qLsqV/index.m3u8
 https://streaming.madanichannel.tv/static/streaming-playlists/hls/d3e49b76-ac06-4689-a641-9200445b647f/master.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.thepapare.com/wp-content/uploads/Logo-01-1.png", THE PAPARE 1 HD
-https://forums-invitations-smart-glasgow.trycloudflare.com/proxy/IndVsSri-Hindi-Powered-By-JioHotstar/master.m3u8
+
 
 #EXTINF:-1 tvg-logo="https://www.thepapare.com/wp-content/uploads/Logo-01-1.png", THE PAPARE 2 HD
-https://forums-invitations-smart-glasgow.trycloudflare.com/proxy/IndiaVsSriLanka-3rdODI-PB-JioTvPlus-SFlex-LittleCoder/manifest.mpd
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)
+http://cdn.pishow.tv/live/374/master.m3u8
 
 #EXTINF:-1 tvg-logo="https://styxsports.b-cdn.net/styxsports-public/web-images/logo(1).png?optimizer=image&width=200" group-title="Cricket", STYX SPORTS 1
 #EXTVLCOPT:http-referrer=https://www.styxsports.com/
