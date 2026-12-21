@@ -167,20 +167,16 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/c7di7zkdor/out/v1
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n59gzaiyg6/out/v1/eea6111c001f40d09881242cf50a4dd8/cenc.mpd
 
 #EXTINF:-1, tvg-logo="https://emiratescricket.com/storage/uploads/news/1671272759.png", INTERNATIONAL T20 LEAGUE LIVE
-http://103.114.11.37:8081/Unite8-sports-1/index.m3u8?token=sbox
-http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/35.m3u8
+
 
 #EXTINF:-1, tvg-logo="https://emiratescricket.com/storage/uploads/news/1671272759.png", INTERNATIONAL T20 LEAGUE LIVE
-https://tvsen3.aynaott.com/Sports1/mono.m3u8
+
 
 #EXTINF:-1, tvg-logo="https://emiratescricket.com/storage/uploads/news/1671272759.png", INTERNATIONAL T20 LEAGUE LIVE
-https://jioplaylistdown30568.yecic62314.workers.dev/live.m3u8?id=2757
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)
-http://cdn.pishow.tv/live/1569/master.m3u8
-http://107.167.16.138/zeezesthd/tracks-v1a1/mono.ts.m3u8?token=test
+
 
 #EXTINF:-1, tvg-logo="https://emiratescricket.com/storage/uploads/news/1671272759.png", INTERNATIONAL T20 LEAGUE LIVE
-#https://d3bq19vx8xhpwy.cloudfront.net/live/myStream/playlist.m3u8
+
 
 #EXTINF:-1 tvg-chno="404" tvg-logo="https://epg.pw/media/images/epg/2025/05/09/20250509042549016858_59.png", Cricbuzz 1
 #KODIPROP:inputstream=inputstream.adaptive
