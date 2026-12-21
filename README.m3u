@@ -227,7 +227,7 @@ https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist.m3u8
 http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=t_sports_fhd&sm=.m3u8
 
 #EXTINF:-1, tvg-logo="https://outspoken.newagebd.com/files/img/202610/54fef23146f34970fffdfc229a19cc03.jpg", D3 TROPHY
-https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=ESeK2qWTROnqUU-EqdtYBw&e=2075227853&scheme=https
+#https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=ESeK2qWTROnqUU-EqdtYBw&e=2075227853&scheme=https
 
 #EXTINF:-1, tvg-logo="https://outspoken.newagebd.com/files/img/202610/54fef23146f34970fffdfc229a19cc03.jpg", D3 TROPHY
 http://103.16.24.4:8083/19.m3u8
@@ -242,7 +242,7 @@ http://103.209.196.22:84/feed1001/index.m3u8
 http://103.209.196.22:84/feed1001/index.m3u8
 
 #EXTINF:-1, tvg-logo="https://outspoken.newagebd.com/files/img/202610/54fef23146f34970fffdfc229a19cc03.jpg", D3 TROPHY
-https://box.bbaria.net/Nagorik_TV/tracks-v1a1/mono.m3u8
+
 
 #EXTINF:-1, tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/17/GenericIDWWE.PNG/revision/latest?cb=20141006222432", WWE NETWORK
 http://103.114.11.37:8081/WWE-24/7/index.m3u8?token=sbox
