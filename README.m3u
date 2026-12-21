@@ -220,28 +220,28 @@ https://flussonic.defineatoz.com/PTV/index.m3u8
 #EXTINF:-1 group-title="Sports" tvg-logo="https://i.imgur.com/l4oX0gf.png",KTV Sport Plus (1080p)
 https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist.m3u8
 
-#EXTINF:-1, tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/18833/image/dark", BAN VS SA odi
+#EXTINF:-1, tvg-logo="https://outspoken.newagebd.com/files/img/202610/54fef23146f34970fffdfc229a19cc03.jpg", D3 TROPHY
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=
 http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=t_sports_fhd&sm=.m3u8
 
-#EXTINF:-1, tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/18833/image/dark", BAN VS SA odi
+#EXTINF:-1, tvg-logo="https://outspoken.newagebd.com/files/img/202610/54fef23146f34970fffdfc229a19cc03.jpg", D3 TROPHY
 https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=ESeK2qWTROnqUU-EqdtYBw&e=2075227853&scheme=https
 
-#EXTINF:-1, tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/18833/image/dark", BAN VS SA odi
+#EXTINF:-1, tvg-logo="https://outspoken.newagebd.com/files/img/202610/54fef23146f34970fffdfc229a19cc03.jpg", D3 TROPHY
 http://103.16.24.4:8083/19.m3u8
 https://sflex.fun/SFlex-StarShare/1856.m3u8
 
-#EXTINF:-1, tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/18833/image/dark", BAN VS SA odi
+#EXTINF:-1, tvg-logo="https://outspoken.newagebd.com/files/img/202610/54fef23146f34970fffdfc229a19cc03.jpg", D3 TROPHY
 https://spchown.bondsplive.site/441109/logosp.webp?&e=.m3u8
 https://tvsen5.aynaott.com/Tndtrtnudrnurtmu/index.m3u8
 http://103.209.196.22:84/feed1001/index.m3u8
 
-#EXTINF:-1, tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/18833/image/dark", BAN VS SA odi
+#EXTINF:-1, tvg-logo="https://outspoken.newagebd.com/files/img/202610/54fef23146f34970fffdfc229a19cc03.jpg", D3 TROPHY
 http://103.209.196.22:84/feed1001/index.m3u8
 
-#EXTINF:-1, tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/18833/image/dark", BAN VS SA odi
+#EXTINF:-1, tvg-logo="https://outspoken.newagebd.com/files/img/202610/54fef23146f34970fffdfc229a19cc03.jpg", D3 TROPHY
 https://box.bbaria.net/Nagorik_TV/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1, tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/17/GenericIDWWE.PNG/revision/latest?cb=20141006222432", WWE NETWORK
