@@ -1246,7 +1246,7 @@ https://tvsen6.aynaott.com/FNHpYdAfsdrhgAdfsw/index.m3u8
 
 #EXTINF:-1 tvg-id="dbc_news" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/DBC%20News.webp" group-title="Bangla",DBC NEWS
 #https://drk6xq0vhn.gpcdn.net/hls/dbc_news_720/index.m3u8
-https://tvsen6.aynaott.com/pF66TkzxfnunSFSdS/index.m3u8
+https://tvsen6.aynaott.com/pF66TkzxfnunSF/index.m3u8
 
 #EXTINF:-1 tvg-chno="118" tvg-id="70e97db9-5a9e-4642-874e-af3d30ba9925" tvg-name="RTV" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/RTV.webp" group-title="Recorded TV",RTV
 https://tvsen5.aynaott.com/drtnsxursudrttnmnmftjtjk/index.m3u8
@@ -1256,7 +1256,7 @@ https://j6nfugukcl.gpcdn.net/tile_6/master.m3u8
 https://tvsen5.aynaott.com/xV4jEfdbtundrdfty/index.m3u8
 
 #EXTINF:-1 tvg-id="0be12af9-e713-4c65-b4ed-b735793a0418" tvg-name="Deepto TV" tvg-logo="https://imglink.cc/cdn/2ODX-FAGY4.png" group-title="Recorded TV",Deepto TV
-https://tvsen5.aynaott.com/tK2BNdfsdfsdf/index.m3u8
+#https://tvsen5.aynaott.com/tK2BNdfsdfsdf/index.m3u8
 https://nkafmbewiff.gpcdn.net/tile_6/master.m3u8
 https://byphdgllyk.gpcdn.net/hls/deeptotv/index.m3u8
 
