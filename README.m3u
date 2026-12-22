@@ -1039,9 +1039,7 @@ https://sflex.fun/SFlex-StarShare/848443.m3u8
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tll6uwepxa/out/v1/a7f67cbb33df46539312956427343886/cenc.mpd
 
 #EXTINF:-1 tvg-chno="477" tvg-logo="https://mediaready.videoready.tv/tatasky/image/fetch/f_auto,fl_lossy,q_auto,w_384,h_216/https://dvdh7g0f0hwck.cloudfront.net/assets/images/channel/EurosportHD_BoxCover_3f6e5dd6-b266-4e52-9b32-13ee2dde23e0.png", EUROSPORT HD
-#http://103.17.193.159:5001/live/875.m3u8
-#http://103.114.11.37:8081/Eurosport-HD/index.m3u8?token=sboxcast
-#https://livetv.shamon-cable.net:8443/Eurosport-HD/index.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814
@@ -1204,6 +1202,7 @@ http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=asian_tv&sm=.m3u8
 https://tvsen6.aynaott.com/pKb5kxftjhdfhAf/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/Rajdhani.webp" group-title="SM_IPTV",RAJDHANI TV
+https://drk6xq0vhn.gpcdn.net/hls/rajdhani_tv.m3u8
 https://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8
 
 #EXTINF:-1 tvg-id="channel_24" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/Channel%2024.webp" group-title="Bangla",CHANNEL 24
@@ -1271,6 +1270,7 @@ https://nkafmbewiff.gpcdn.net/tile_1/master.m3u8
 https://tvsen6.aynaott.com/EWDrV5QskaAdf/index.m3u8
 
 #EXTINF:-1 tvg-id="global_tv" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/Global%20Television.webp" group-title="Bangla",Global Tv
+https://drk6xq0vhn.gpcdn.net/hls/global_tv_hd.m3u8
 https://tvsen6.aynaott.com/y0q9eFAuquAfgjxdfhdhh/index.m3u8
 http://116.204.149.16/globaltv/index.m3u8
 
@@ -1281,10 +1281,11 @@ https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF9
 https://tvsen6.aynaott.com/LeUAsthsyhAsdfdBf/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/Nexus%20Television.webp" group-title="SM_IPTV",Nexus TV
+https://drk6xq0vhn.gpcdn.net/hls/nexus_tv.m3u8
 https://tvsen6.aynaott.com/xdfhdjhfjjAAAFGSDGG/index.m3u8
-https://stream.ottplus.live/live/nexus_tv_abr/index.m3u8
 
 #EXTINF:-1 tvg-id="independent_tv" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/Independent.webp" group-title="Bangla",INDEPENDENT TV
+https://drk6xq0vhn.gpcdn.net/hls/independent_tv.m3u8
 http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=independent&sm=.m3u8
 https://tvsen6.aynaott.com/Wef2Vaevlignobggyul/index.m3u8
 
@@ -1302,16 +1303,18 @@ https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxI
 https://app.ncare.live/live-orgin/channels.stream/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/Bijoy%20TV.webp?raw=true" group-title="SM_IPTV",Bijoy TV
+https://drk6xq0vhn.gpcdn.net/hls/bijoy_tv.m3u8
 https://tvsen6.aynaott.com/N8XfbsdhsdhAD/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/Mohona%20TV.webp" group-title="SM_IPTV",Mohona TV
+https://drk6xq0vhn.gpcdn.net/hls/mohona_tv.m3u8
 https://tvsen6.aynaott.com/tnuxfnunffynyunudn/index.m3u8
 
 #EXTINF:1 tvg-name="boishakhitv" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/Boishakhi%20TV.webp" group-title="All-In-One~ENT🧩",Boishakhi tv
 https://tvsen6.aynaott.com/AfafgAdoetRtWZM57/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/Jamuna%20TV.webp" group-title="SM_IPTV",Jamuna TV
-#http://103.135.253.32:8080/Jamuna-TV/index.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/jamuna_tv.m3u8
 https://tvsen6.aynaott.com/KGdZEdA7qzsdtjAd/index.m3u8
 
 #EXTINF:-1 tvg-id="maasranga_hd" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/Maasranga.webp" group-title="Bangla",MAASRANGA HD
