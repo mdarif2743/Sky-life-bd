@@ -1428,8 +1428,11 @@ http://cdn.pishow.tv/live/1537/master.m3u8
 https://playlist.nocablenetwork.workers.dev/stream/66.ts
 https://d1g8wgjurz8via.cloudfront.net/bpk-tv/ColorsHD/default/ColorsHD.m3u8
 
+#EXTINF:-1  tvg-logo="https://imgur.com/79g2kMA.png",SNB CINEMA
+http://103.182.83.246/hls/snbcinema.m3u8
+
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/etv-gspn-bangla/images/0/00/Tata_Play_BC_logo_2022.png/revision/latest?cb=20220128021535https://static.wikia.nocookie.net/etv-gspn-bangla/images/0/00/Tata_Play_BC_logo_2022.png/revision/latest?cb=20220128021535" group-title="Relagion Channel", tara Bangla cinema
-http://103.148.210.190:8000/play/a0sk/index.m3u8
+
 
 #EXTINF:-1 tvg-id="SET-HD" group-title="Sony Liv | STREAMX" group-logo="https://i.postimg.cc/WztjDJSc/Sony-Liv-(1).jpg" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/SET-LOGO-HD.png",SET HD
 http://38.96.178.205/SONYHD/index.m3u8
