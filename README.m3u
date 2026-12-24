@@ -22,9 +22,11 @@ https://tvsen3.aynaott.com/z24qLsqV/index.m3u8
 https://streaming.madanichannel.tv/static/streaming-playlists/hls/d3e49b76-ac06-4689-a641-9200445b647f/master.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.thepapare.com/wp-content/uploads/Logo-01-1.png", THE PAPARE 1 HD
+http://s1.sm-monirul.top/@sm_iptv_bd/unknown.php?id=thepapare-1&sm=.m3u8
 #https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.thepapare.com/wp-content/uploads/Logo-01-1.png", THE PAPARE 2 HD
+http://s1.sm-monirul.top/@sm_iptv_bd/unknown.php?id=thepapare-2&sm=.m3u8
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)
 http://cdn.pishow.tv/live/374/master.m3u8
 
