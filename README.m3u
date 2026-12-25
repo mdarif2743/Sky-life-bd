@@ -207,6 +207,8 @@ https://afghanlive.tv/aa/proxy.php?s=aHR0cHM6Ly90Z24uYm96enR2LmNvbS9lc2hndHYtZHZ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=
 
+#EXTINF:-1 group-title="TIM CABLE TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6MGYgdEK1dIRJRWCxGVKQfzWtr97l3iQ3nL6pgWXFUg&s=10",ช่อง FTF Sports
+https://1593604785.rsc.cdn77.org/FTF/FTF_SCTE.m3u8
 
 #EXTINF:-1 tvg-id="ptv_sports_hd" tvg-logo="http://monirul.bro.bd/assets/images/PTV SPORTS HD1745044993.png" group-title="Sports",PTV SPORTS HD
 https://live.msnetworks.net/ptv-sports/master.m3u8
