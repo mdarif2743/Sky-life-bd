@@ -35,8 +35,8 @@ http://cdn.pishow.tv/live/374/master.m3u8
 https://sxcce.dpdns.org/live/89860.m3u8
 
 #EXTINF:-1 tvg-logo="https://styxsports.b-cdn.net/styxsports-public/web-images/logo(1).png?optimizer=image&width=200" group-title="Cricket", STYX SPORTS 2
-#EXTVLCOPT:http-referrer=https://www.styxsports.com/
-
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)
+http://cdn.pishow.tv/live/1165/master.m3u8
 
 #EXTINF:-1 tvg-logo="https://styxsports.b-cdn.net/styxsports-public/web-images/logo(1).png?optimizer=image&width=200" group-title="Cricket", STYX SPORTS 3
 #EXTVLCOPT:http-referrer=https://www.styxsports.com/
