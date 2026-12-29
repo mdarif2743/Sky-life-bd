@@ -1617,6 +1617,9 @@ http://mag.diamondtv.one:80/live/unur/rtdVDBNG2z/200511.m3u8
 http://cdn.pishow.tv/live/1023/master.m3u8
 http://163.61.226.31:9981/stream/channelid/1225596390?profile=pass
 
+#EXTINF:-1 channel-id="IN40000100Y" tvg-id="IN40000100Y" tvg-chno="1109" tvg-name="The Movie Club+2" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN40000100Y_20260812T011014SQUARE.png&h=250" group-title="Entertainment",The Movie Club+2
+https://jmp2.uk/stvp-IN40000100Y
+
 #EXTINF:-1 tvg-id="3543" tvg-name="Eros Universe Bollywood Cinema" tvg-logo="http://103.17.193.159:5001/jtvimage/blywcm.png" tvg-language="Hindi" tvg-type="Movies" group-title="Movies", Eros Universe Bollywood Cinema
 
 
