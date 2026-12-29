@@ -1162,23 +1162,19 @@ https://drk6xq0vhn.gpcdn.net/hls/btv_ctg_720/index.m3u8
 https://tvsen6.aynaott.com/TjGR1cgnhxfhxfgnfgnj/index.m3u8
 
 #EXTINF:-1 tvg-chno="113" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/1/15/BTV_News_Logo.svg/1280px-BTV_News_Logo.svg.png" group-title="BANGLADESH", বিটিভি নিউজ
-http://s3.smmonirul.com/@sm_iptv_bd/btv_news_hd/index.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/btv_world_720/index.m3u8
 https://bd-tv.sm-monirul-islam-rs.workers.dev/btv_news/index.m3u8
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/btvbd-office-sg.stream/index.m3u8
 
 #EXTINF:-1 tvg-chno="114" tvg-logo="https://raw.githubusercontent.com/AsimDipto/Logo-box/refs/heads/main/Bangladesh/sangsad-television-bd.png" group-title="BANGLADESH", সংসদ বাংলাদেশ
-https://bd-tv.sm-monirul-islam-rs.workers.dev/btv_shangshad/index.m3u8
-https://bd-tv.sm-monirul-islam-rs.workers.dev/btv_shangshad/index.m3u8
-https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/songsodtv-world.stream/tracks-v1a1/mono.m3u8
+
 
 #EXTINF:-1 tvg-id="atn_bangla" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/ATN%20Bangla.webp" group-title="Bangla",ATN BANGLA
 #https://statiics.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/atnbd-8-org.stream/tracks-v1a1/mono.m3u8?wmsAuthSign=|Referer=https://www.jagobd.com/
-#http://103.135.253.32:8080/ATN-Bangla/index.m3u8
-https://tvsen5.aynaott.com/xftyxmxymnmAF/index.m3u8
-https://tvsen5.aynaott.com/P3y2URgG7LDe/index.m3u8
+https://tvsen5.aynaott.com/xftyxmxymGTSB/index.m3u8
 
 #EXTINF:-1 tvg-id="atn_news" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/ATN%20News.webp" group-title="Bangla",ATN NEWS
-https://tvsen6.aynaott.com/da6WMXAksrtyh/index.m3u8
+https://tvsen6.aynaott.com/da6WMXAks547t/index.m3u8
 
 #EXTINF:-1 tvg-chno="119" tvg-logo="https://i.imgur.com/bahWhBG.png" group-title="BANGLADESH",মাই টিভি
 https://tvsen6.aynaott.com/XMpHxfjAShSDg/index.m3u8
@@ -1232,7 +1228,7 @@ https://tvsen6.aynaott.com/FNHpYdAfsdrhgAd/index.m3u8
 
 #EXTINF:-1 tvg-id="dbc_news" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/DBC%20News.webp" group-title="Bangla",DBC NEWS
 #https://drk6xq0vhn.gpcdn.net/hls/dbc_news_720/index.m3u8
-https://tvsen6.aynaott.com/pF66TkzxfnunSF/index.m3u8
+https://tvsen6.aynaott.com/pF66TkzxfnunGS/index.m3u8
 
 #EXTINF:-1 tvg-chno="118" tvg-id="70e97db9-5a9e-4642-874e-af3d30ba9925" tvg-name="RTV" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/RTV.webp" group-title="Recorded TV",RTV
 https://tvsen5.aynaott.com/drtnsxursudrttnmnmftjtjk/index.m3u8
@@ -1258,7 +1254,7 @@ https://cdn.ghuddi.live/tvapp/Bangla_TV_EU_New/playlist.m3u8|Referer=https://ghu
 https://tvsen6.aynaott.com/EWDrV5QskaARBN/index.m3u8
 
 #EXTINF:-1 tvg-id="global_tv" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/Global%20Television.webp" group-title="Bangla",Global Tv
-#https://drk6xq0vhn.gpcdn.net/hls/global_tv_hd.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/global_tv_hd.m3u8
 https://tvsen6.aynaott.com/y0q9eFAuquAfgjxdfhdhh/index.m3u8
 http://116.204.149.16/globaltv/index.m3u8
 
@@ -1280,7 +1276,7 @@ http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=independent&sm=.m3u8
 https://tvsen6.aynaott.com/Wef2Vaevlignobggyul/index.m3u8
 
 #EXTINF:-1 tvg-name="Ekhon Tv" tvg-logo="https://i.postimg.cc/SNnz9nWH/Ekhon-Logo.png" group-title="All-In-One~ENT🧩",Ekhon Tv
-
+https://tvsen6.aynaott.com/fbgZdfyjudjdjDDFHn56/index.m3u8
 
 #EXTINF:-1 tvg-id="141" group-title="Entertainment" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/SRK.webp?raw=true",SRK TV 
 https://srktv.net/srktvhls/cdnlive_srktv.m3u8
@@ -1293,12 +1289,12 @@ https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxI
 https://app.ncare.live/live-orgin/channels.stream/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/Bijoy%20TV.webp?raw=true" group-title="SM_IPTV",Bijoy TV
-#https://drk6xq0vhn.gpcdn.net/hls/bijoy_tv.m3u8
-https://tvsen6.aynaott.com/N8XfbsdhsdhAD/index.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/bijoy_tv.m3u8
+https://tvsen6.aynaott.com/N8Xfbsdh7654HFGAD/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/Mohona%20TV.webp" group-title="SM_IPTV",Mohona TV
 #https://drk6xq0vhn.gpcdn.net/hls/mohona_tv.m3u8
-https://tvsen6.aynaott.com/tnuxfnunffynyunudn/index.m3u8
+https://tvsen6.aynaott.com/tnuxfnunffynyuGSTB/index.m3u8
 
 #EXTINF:1 tvg-name="boishakhitv" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/Boishakhi%20TV.webp" group-title="All-In-One~ENT🧩",Boishakhi tv
 https://tvsen6.aynaott.com/AfafgAdoetRtWZ/index.m3u8
@@ -1317,12 +1313,12 @@ https://mtv.sunplex.live/MAASRANGA/index.m3u8
 https://drk6xq0vhn.gpcdn.net/hls/nagorik_tv_hd_720/index.m3u8
 
 #EXTINF:-1 tvg-id="news24hd" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/News%2024%20HD.webp" group-title="Bangla",NEWS.24.HD
-#https://drk6xq0vhn.gpcdn.net/hls/news_24_hd_720/index.m3u8
-https://tvsen6.aynaott.com/dsrhshRAfAvfsde/index.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/news_24_hd_720/index.m3u8
+https://tvsen6.aynaott.com/dsrhshRAfAv/index.m3u8
 
 #EXTINF:-1 tvg-id="somoy_tv" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/Somoy%20TV.webp" group-title="Bangla",SOMOY TV
 #https://drk6xq0vhn.gpcdn.net/hls/somoy_tv_720/index.m3u8
-https://tvsen6.aynaott.com/4XcqdofghuAsdsdfS/index.m3u8
+https://tvsen6.aynaott.com/4XcqdofghBNG/index.m3u8
 
 #EXTINF:-1 tvg-logo="http://upload.wikimedia.org/wikipedia/commons/e/ef/Star_Jalsha_logo_2023.png" group-title="AynaOTT - IN Bangla",Star Jalsha
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)
