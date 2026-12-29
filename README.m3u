@@ -241,7 +241,7 @@ http://103.16.24.4:8083/19.m3u8
 https://sflex.fun/SFlex-StarShare/1856.m3u8
 
 #EXTINF:-1, tvg-logo="https://outspoken.newagebd.com/files/img/202610/54fef23146f34970fffdfc229a19cc03.jpg", D3 TROPHY
-https://spchown.bondsplive.site/441109/logosp.webp?&e=.m3u8
+#https://spchown.bondsplive.site/441109/logosp.webp?&e=.m3u8
 https://tvsen5.aynaott.com/Tndtrtnudrnurtmu/index.m3u8
 http://103.209.196.22:84/feed1001/index.m3u8
 
@@ -249,7 +249,7 @@ http://103.209.196.22:84/feed1001/index.m3u8
 http://103.209.196.22:84/feed1001/index.m3u8
 
 #EXTINF:-1, tvg-logo="https://outspoken.newagebd.com/files/img/202610/54fef23146f34970fffdfc229a19cc03.jpg", D3 TROPHY
-http://s1.sm-monirul.top/@sm_iptv_bd/h2so4.php?id=iscreen&sm=.m3u8
+http://s5.sm-monirul.top/@sm_iptv_bd/jadoo/live.php/tspors/index.m3u8
 https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8
 
 #EXTINF:-1, tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/17/GenericIDWWE.PNG/revision/latest?cb=20141006222432", WWE NETWORK
