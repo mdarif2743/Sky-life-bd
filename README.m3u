@@ -2049,6 +2049,9 @@ http://107.167.16.138/zeezesthd/index.m3u8?token=test
 https://d2esfk1pb9cdob.cloudfront.net/master.m3u8
 https://dai.google.com/linear/hls/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8
 
+#EXTINF:-1 channel-id="IN3600005NF" tvg-id="IN3600005NF" tvg-chno="1210" tvg-name="Korean TV" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN3600005NF_20260623T015221SQUARE.png&h=250" group-title="Entertainment",Korean TV
+https://jmp2.uk/stvp-IN3600005NF
+
 #EXTINF:-1 channel-id="IN3800010SH" tvg-id="IN3800010SH" tvg-chno="1123" tvg-name="Hollywood Desi" tvg-logo="https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN3800010SH_20260623T015040SQUARE.png&h=250" group-title="Entertainment",Hollywood Desi
 https://jmp2.uk/stvp-IN3800010SH
 
