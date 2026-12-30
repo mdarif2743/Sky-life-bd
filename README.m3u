@@ -1961,6 +1961,7 @@ https://drk6xq0vhn.gpcdn.net/hls/hum_tv.m3u8
 https://j6nfugukcl.gpcdn.net/tile_3/master.m3u8
 
 #EXTINF:-1 tvg-id="HumSitaray.pk@HD" tvg-logo="https://i.imgur.com/D0A0eUJ.png" group-title="Pakistan" group-title="Entertainment",Hum Sitaray
+https://live.msnetworks.net/hum-sitaray/master.m3u8
 https://cdn4.mjunoon.tv:8087/streamtest/157-4M/chunks.m3u8
 
 #EXTINF:-1 tvg-id="LTNFamily.pk@SD" tvg-logo="https://i.ibb.co/Fk5Gfj4y/LTN-Family-HD.jpg" group-title="Pakistan" group-title="Entertainment",LTN Family
