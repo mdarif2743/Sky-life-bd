@@ -1026,6 +1026,10 @@ https://sflex.fun/SFlex-StarShare/848443.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tll6uwepxa/out/v1/a7f67cbb33df46539312956427343886/cenc.mpd
 
+#EXTINF:-1 tvg-id="ASports.pk" tvg-logo="https://i.imgur.com/EVJuFRs.png" group-title="Pakistan" group-title="Sports",A Sports
+https://live.msnetworks.net/a-sports/master.m3u8
+https://cdn01.medialive.one:2096/ASPORTSFHD/index.m3u8
+
 #EXTINF:-1 tvg-chno="477" tvg-logo="https://mediaready.videoready.tv/tatasky/image/fetch/f_auto,fl_lossy,q_auto,w_384,h_216/https://dvdh7g0f0hwck.cloudfront.net/assets/images/channel/EurosportHD_BoxCover_3f6e5dd6-b266-4e52-9b32-13ee2dde23e0.png", EUROSPORT HD
 https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
 #KODIPROP:inputstream=inputstream.adaptive
@@ -1886,10 +1890,6 @@ https://login.bheem.tv/bpk-tv/22052/output/index.mpd
 
 #EXTINF:-1 tvg-id="A1TV.pk" tvg-logo="" group-title="Pakistan" group-title="ISLAMIC" group-title="Entertainment",ARY QTV
 https://aryqtvm.aryzap.com/v1/0183ea2a0eec0b8ed5941a38bc76/0183ea2a4e470b8ed5aa4d793457/ARYQTVH264_1080p.m3u8?isSubM3u8=1
-
-#EXTINF:-1 tvg-id="ASports.pk" tvg-logo="https://i.imgur.com/EVJuFRs.png" group-title="Pakistan" group-title="Sports",A Sports
-https://live.msnetworks.net/a-sports/master.m3u8
-https://cdn01.medialive.one:2096/ASPORTSFHD/index.m3u8
 
 #EXTINF:-1 tvg-id="APlusTV.pk" tvg-logo="https://i.imgur.com/uu0UJme.png" group-title="Pakistan" group-title="Entertainment",A-Plus TV
 https://vodzong.mjunoon.tv:8087/streamtest/APlus-118/playlist.m3u8
