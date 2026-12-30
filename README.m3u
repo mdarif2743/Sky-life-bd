@@ -22,11 +22,9 @@ https://tvsen3.aynaott.com/z24qLsqV/index.m3u8
 https://streaming.madanichannel.tv/static/streaming-playlists/hls/d3e49b76-ac06-4689-a641-9200445b647f/master.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.thepapare.com/wp-content/uploads/Logo-01-1.png", THE PAPARE 1 HD
-http://s1.sm-monirul.top/@sm_iptv_bd/unknown.php?id=thepapare-1&sm=.m3u8
-#https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8
+
 
 #EXTINF:-1 tvg-logo="https://www.thepapare.com/wp-content/uploads/Logo-01-1.png", THE PAPARE 2 HD
-http://s1.sm-monirul.top/@sm_iptv_bd/unknown.php?id=thepapare-2&sm=.m3u8
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)
 http://cdn.pishow.tv/live/374/master.m3u8
 
@@ -253,7 +251,6 @@ http://s5.sm-monirul.top/@sm_iptv_bd/jadoo/live.php/tspors/index.m3u8
 https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8
 
 #EXTINF:-1, tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/17/GenericIDWWE.PNG/revision/latest?cb=20141006222432", WWE NETWORK
-http://edge02.cdn.omxx.net/live/en/us/unit/wwe_network/index.m3u8
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/VCQ4ADX96VH4G8PY7URBWRQU/11056/index.m3u8
 
 #EXTINF:-1, tvg-logo="https://raw.githubusercontent.com/mdarif2743/Sky-life-bd/main/IMG_20260723_130039_939.jpg", SKY LIFE BD( live football)
@@ -1632,6 +1629,9 @@ https://zee5.cdn.runn.tv/zfast/stream/zeedil/playlist.m3u8
 #EXTINF:-1 tvg-id="3544" tvg-name="Eros Universe Entertainment" tvg-logo="http://103.17.193.159:5001/jtvimage/ersent.png" tvg-language="Hindi" tvg-type="Movies" group-title="Movies", Eros Universe Entertainment
 
 
+#EXTINF:-1 tvg-id="ZeeCinema.in@ME" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_CINEMA/images/LOGO_HD/LOGO_HD_image.png" group-title="Movies",Zee Cinema ME (432p) [Geo-blocked]
+https://ev-eu-hw-fast-mpd.starzplayarabia.com/Zee_Cinema/dash/drm/index.mpd
+
 #EXTINF:-1 tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ColorsCineplexHD.png" group-title="HINDI", COLORS CINEPLEX HD
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)
 http://cdn.pishow.tv/live/326/master.m3u8
@@ -2313,80 +2313,61 @@ https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/8m8cd46i1t/
 https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Vtk2cGI.png" group-title="Sports",beIN Sports 1 (720p)
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8
 https://cp11.adabmedia.com/hls2/bein1.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/vUJZSvs.png" group-title="Sports",beIN Sports 2 (720p)
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8
+
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/UYSMao3.png" group-title="Sports",beIN Sports 3 (720p)
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_fhd/index.m3u8
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_fhd/index.m3u8
+
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/vwAgJNi.png" group-title="Sports",beIN Sports 4 (1080p)
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_fhd/index.m3u8
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_fhd/index.m3u8
+
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/2Rha5aY.png" group-title="Sports",beIN Sports 5 (1080p)
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_fhd/index.m3u8
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_fhd/index.m3u8
+
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/0wBdLYb.png" group-title="Sports",beIN Sports 6 (1080p)
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_fhd/index.m3u8
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_fhd/index.m3u8
+
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/iODFwZi.png" group-title="Sports",beIN Sports 7 (1080p)
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_fhd/index.m3u8
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_fhd/index.m3u8
+
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/CaFEyVn.png" group-title="Sports",beIN Sports 8 (1080p)
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_fhd/index.m3u8
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_fhd/index.m3u8
+
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/RLrMBlm.png" group-title="Sports",beIN Sports (720p)
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_hd/index.m3u8
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_hd/index.m3u8
+
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ZNjQzR5.png" group-title="Sports",beIN Sports News (1080p)
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/O9lTxQA.png" group-title="Sports",beIN Sports Xtra 1 (1080p)
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_1_hd/index.m3u8
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_1_hd/index.m3u8
+
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/08Y2CW1.png" group-title="Sports",beIN Sports Xtra 2 (1080p)
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_2_hd/index.m3u8
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_2_hd/index.m3u8
+
 
 #EXTINF:-1 tvg-logo="https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/logos-_beINSPORTSXTRA3.png" group-title="Sports",beIN Sports Xtra 3 (1080p)
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_3_hd/index.m3u8
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_3_hd/index.m3u8
+
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRclZPKBJ19uLwHVtsdzc0a_SMaxHne7MiyG8KRmB-FlkPwiEMF6YXpp5pG&s=10" group-title="Sports",beIN Sports Xtra 4 (720p)
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_4_hd/index.m3u8
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_4_hd/index.m3u8
+
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSkp6IxRtgjtowTSi2Kc4dwr7IQTWeksc74Dhwczn7xmHUdLtK78r_lVA&s=10" group-title="Sports",beIN Sports Xtra 5 (720p)
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_5_hd/index.m3u8
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_5_hd/index.m3u8
+
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTgsn6DAZ83OYm60D1GTM45z_7Gwg3Mj7hz-SXQ7kCF2bZOx2ZrOo4LnE&s=10" group-title="Sports",beIN Sports Xtra 6 (720p)
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_6_hd/index.m3u8
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_6_hd/index.m3u8
+
 
 #EXTINF:-1 tvg-logo="https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/beIN_SPORTS_XTRA_07_bein.com_.png" group-title="Sports",beIN Sports Xtra 7 (720p)
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_7_hd/index.m3u8
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_7_hd/index.m3u8
+
 
 #EXTINF:-1 tvg-logo="https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/beIN_SPORTS_XTRA_08_Bein.com_.png" group-title="Sports",beIN Sports Xtra 8 (720p)
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_8_hd/index.m3u8
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_8_hd/index.m3u8
+
 
 #EXTINF:-1 tvg-logo="https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/beIN_SPORTS_XTRA_Digital_09_Bein.com_.png" group-title="Sports",beIN Sports Xtra 9 (720p)
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_9_hd/index.m3u8
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_9_hd/index.m3u8
+
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co.com/CtHSL6T/20241123-101150.png" group-title="Sports" tvg-id="espn.id" ch-number="54" tvg-name="ESPN", ESPN
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
