@@ -2489,8 +2489,8 @@ https://live.cbntvusa.net/hls/cbntv/index.m3u8
 #EXTINF:-1  tvg-logo="https://imgur.com/79g2kMA.png",Matribhumi TV
 https://live.playmax.live/matribhumi/index.m3u8
 
-#EXTINF:-1, CB 24
-
+#EXTINF:-1, ATN BANGLA UK
+https://cd198.anystream.uk:9092/iqapp/atbla85tv/chunks.m3u8?nimblesessionid=187756179
 
 #EXTINF:-1, Nabir tv
 http://103.158.133.53:8080/Nabir-Tv/index.m3u8
