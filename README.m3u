@@ -1186,9 +1186,11 @@ https://drk6xq0vhn.gpcdn.net/hls/my_tv_720/index.m3u8
 https://tvsen6.aynaott.com/XMpHxfjAShSDg/index.m3u8
 
 #EXTINF:-1 tvg-chno="117" tvg-id="21e75798-3b6a-4214-9d93-b3fecaa4e700" tvg-name="Bangla Vision" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/Banglavision.webp" group-title="Recorded TV",Bangla Vision
+https://drk6xq0vhn.gpcdn.net/hls/bangla_vision_720/index.m3u8
 https://tvsen5.aynaott.com/tgUzrtunAFgdFb/index.m3u8
 
 #EXTINF:-1 tvg-id="asiah_tv" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/Asian%20TV.webp" group-title="Bangla",Asiah Tv
+https://drk6xq0vhn.gpcdn.net/hls/asian_tv_720/index.m3u8
 https://tvsen6.aynaott.com/pKb5kxftjhdfhAf/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/Rajdhani.webp" group-title="SM_IPTV",RAJDHANI TV
@@ -1213,6 +1215,7 @@ https://drk6xq0vhn.gpcdn.net/hls/star_news_hd_720/index.m3u8
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/starnewsbd.stream/playlist.m3u8
 
 #EXTINF:-1 tvg-id="b3f0df76-15ba-4ede-a7de-bbaaf23a630e" tvg-name="ETV" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/Ekushey%20ETV.webp" group-title="Channels",ETV
+https://ekusheyserver.com/etvlivesn.m3u8
 https://tvsen6.aynaott.com/y4mEVZNAAEGNU/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/Desh%20TV.webp?raw=true" group-title="SM_IPTV",Desh TV
