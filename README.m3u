@@ -1786,6 +1786,9 @@ http://146.59.253.52:8080/hindihitshd/index.m3u8
 #EXTINF:-1  tvg-logo="https://imgur.com/79g2kMA.png",Baallee
 https://mcncdndigital.com/balleballetv/tracks-v1a1/mono.ts.m3u8
 
+#EXTINF:-1 tvg-logo="https://i.imgur.com/lxR5FKh.png" group-title="Nepal",Vision Beats (720p)
+http://a-edge.bliscdn.com/Visionbeats/index.m3u8
+
 #EXTINF:-1 tvg-id="ch_115" tvg-name="SGGN Music" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/SGGN%20Music.webp" group-title="TV",SGGN Music
 https://ethersoftwaresolution.com/live/sgcnmusic/index.m3u8
 
